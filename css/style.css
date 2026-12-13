@@ -216,15 +216,28 @@ section {
   box-shadow: 0 3px 8px rgba(0,0,0,0.18);
 }
 
-.oeffnungszeiten {
+.hof-hours-details {
   flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.oeffnungszeiten,
+.weihnachtshinweis {
   padding: 16px 18px;
   background: #fff;
   border-radius: 8px;
   box-shadow: 0 3px 8px rgba(0,0,0,0.08);
 }
 
-.oeffnungszeiten h3 {
+.weihnachtshinweis {
+  background: #fff8e8;
+  border-left: 4px solid #a47732;
+}
+
+.oeffnungszeiten h3,
+.weihnachtshinweis h3 {
   margin-top: 0;
 }
 
@@ -241,7 +254,7 @@ section {
   }
 
   .hof-hours-image,
-  .oeffnungszeiten {
+  .hof-hours-details {
     flex-basis: 100%;
   }
 }
