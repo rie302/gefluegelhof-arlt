@@ -227,6 +227,8 @@ section {
   background: #f8fbf6;
   border: 2px solid #2f5d32;
   border-radius: 12px;
+  padding: 10px;
+  padding-bottom: 0px;
   box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
 
